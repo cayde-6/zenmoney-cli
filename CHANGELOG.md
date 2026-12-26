@@ -7,6 +7,17 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+## [0.2.4] - 2026-12-26
+
+### Changed
+
+- Update the build tools to tsup 9.0.0, TypeScript 7.1.2 and Node.js types 22.20.8.
+- Target Dependabot updates at `develop`.
+
+### Security
+
+- Update the locked development dependencies to Vite 8.4.5 and Vitest 5.1.2, including the matching coverage plugin and mocker.
+
 ## [0.2.3] - 2026-11-23
 
 ### Security
@@ -291,7 +302,8 @@ Initial release of `@cayde-6/zenmoney-cli`.
   category titles from real ZenMoney data are still handled correctly at
   runtime.
 
-[Unreleased]: https://github.com/cayde-6/zenmoney-cli/compare/v0.2.3...HEAD
+[Unreleased]: https://github.com/cayde-6/zenmoney-cli/compare/v0.2.4...HEAD
+[0.2.4]: https://github.com/cayde-6/zenmoney-cli/compare/v0.2.3...v0.2.4
 [0.2.3]: https://github.com/cayde-6/zenmoney-cli/compare/v0.2.2...v0.2.3
 [0.2.2]: https://github.com/cayde-6/zenmoney-cli/compare/v0.2.1...v0.2.2
 [0.2.1]: https://github.com/cayde-6/zenmoney-cli/compare/v0.2.0...v0.2.1
